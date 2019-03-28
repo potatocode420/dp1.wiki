@@ -1,6 +1,7 @@
 # Meeting Agenda
 Date/Location: 25-Aug-2015 at 15:30 in EN310
-##Information Updates/Reminders
+
+## Information Updates/Reminders
 * The next two weeks are going to be about understanding the
 legacy Battleship code base so that we can plan for the work to
 fix and improve it.
@@ -9,7 +10,7 @@ Ask for help if that’s a problem.
 * We’ll be using toggl.com to keep track of time.
 * The Programming Help Desk (Room E620) is available to help us with
 programming for this unit.
-##Decisions Needed
+## Decisions Needed
 * None (only general items requiring Actions this week)
 ##General Items
 * Everyone needs to download the old code and make sure they can
@@ -43,19 +44,19 @@ what needs to be done. Someone should investigate and report.
 new features that could be added (not bugs to fix). The work
 should not be done at this stage.
 
-#Meeting Minutes
+# Meeting Minutes
 Date/Location:	28-Mar-2019,	Swinburne University of Technology
 Attendees: Marc Chai, Lim Jia Lok, Aldalton Choo
 Start Time: [exact!]
 End Time: [exact!]
 
-##Decisions
+## Decisions
 * [List of decisions, such as what the team will do.]
 * [Ideally linked to a task or reference document]
 * [Decisions often require actions as well, i.e. update process document]
 * ...
 
-##Actions
+## Actions
 * [This is the main list that we need]
 * [Each action has Target Date, Personal(s), action inc outcome]
 * ...	
