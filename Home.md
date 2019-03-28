@@ -1,5 +1,5 @@
 # Meeting Agenda
-Date/Location: 25-Aug-2015 at 15:30 in EN310
+Date/Location: 25-Aug-2015 at 15:30 at Swinburne University of Technology in A302
 
 ## Information Updates/Reminders
 * The next two weeks are going to be about understanding the
@@ -45,9 +45,12 @@ new features that could be added (not bugs to fix). The work
 should not be done at this stage.
 
 # Meeting Minutes
-Date/Location:	28-Mar-2019,	Swinburne University of Technology
+Date/Location:	28-Mar-2019 at Swinburne University of Technology in A302
+
 Attendees: Marc Chai, Lim Jia Lok, Aldalton Choo
+
 Start Time: [exact!]
+
 End Time: [exact!]
 
 ## Decisions
