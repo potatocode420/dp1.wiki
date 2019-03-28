@@ -49,7 +49,7 @@ Date/Location: 28/3/19 at Swinburne University of Technology in A302
 
 Attendees: Marc Chai, Lim Jia Lok, Aldalton Choo
 
-Start Time: [exact!]
+Start Time: [2:30]
 
 End Time: [exact!]
 
