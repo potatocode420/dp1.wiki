@@ -177,3 +177,9 @@ All these files can be found in the battleships file downloaded from blackboard:
    README ( Contains the instruction needed to run the battleship game)
 
    run.sh (used to trigger run process)
+
+## Finding non-related files to battleship and deleting them
+
+* Bin file found in battleship file is not related because it is empty and is deleted
+
+* tmp file found in battleship file is not related becuase it is empty and is deleted
