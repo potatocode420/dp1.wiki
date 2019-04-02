@@ -65,28 +65,28 @@ End Time: [exact!]
 * ...	
 
 # Coding Standards
-•Class names and method names use PascalCasing
+* Class names and method names use PascalCasing
 
-•Method arguments and local variables use camelCasing
+* Method arguments and local variables use camelCasing
 
-•Hungarian notation and SCREAMING CAPS should not be used
+* Hungarian notation and SCREAMING CAPS should not be used
 
-•Abbreviations should be avoided unless commonly used (such as ID,XML,FTP, etc)
+* Abbreviations should be avoided unless commonly used (such as ID,XML,FTP, etc)
 
-•Abbreviations that are 3 characters or more should use PascalCasing
+* Abbreviations that are 3 characters or more should use PascalCasing
 
-•Avoid underscores unless it is to prefix static variables with underscore (_customerId)
+* Avoid underscores unless it is to prefix static variables with underscore (_customerId)
 
-•Class names should be nouns 
+* Class names should be nouns 
 
-•Source files should be named according to their main classes
+* Source files should be named according to their main classes
 
-•Namespaces should be organised with a clear structure
+* Namespaces should be organised with a clear structure
 
-•Curly braces can either be in the same line OR vertically aligned throughout the code, as long as it is consistent
+* Curly braces can either be in the same line OR vertically aligned throughout the code, as long as it is consistent
 
-•Static variables should be at the very top of the class, with all member variables below it
+* Static variables should be at the very top of the class, with all member variables below it
 
-•Singular names should be used for enumerations
+* Singular names should be used for enumerations
 
-•Enumeration names should not have any suffixes or prefixes
+* Enumeration names should not have any suffixes or prefixes
