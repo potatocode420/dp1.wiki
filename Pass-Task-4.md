@@ -90,3 +90,54 @@ End Time: [exact!]
 * Singular names should be used for enumerations
 
 * Enumeration names should not have any suffixes or prefixes
+
+#List of files and descriptions
+
+All these files can be found in the battleships file downloaded from blackboard:
+
+  bin file contains:
+    nothing 
+    
+  lib file contains:
+    1. godly file
+    2. mac file
+    3. sdl13 file
+    4. win file
+    5. cygpath file
+    6. Swingame.dll (application extension)
+    7. Swingame.dll (Microsoft access database)
+
+  Resources file contains:
+    1. animations file (contains the animation required for the battleship game)
+    2. bundles file (contains the bundles file needed to load the game like splash animation for startup and images)
+    3. fonts file (contains the fonts used by the battleship game)
+    4. images file (contains the images used by battleship game)
+    5. panels file (contains the panels used by battleship game)
+    6. sounds file (contains the sounds used by battleship game)
+    7. highscores file (text document, contains all the highscores made by players playing the game)
+    8. SwinGame.icns (ICNS File)
+    9. SwinGame (Icon file)
+
+  Src file contains:
+    1. Model file (contains VB files created in visual basic language to create models used by battleship game)
+    2. DeploymentController.vb (VB file - project item file created in Visual Basic language)
+    3. DiscoveryController.vb (VB file - project item file created in Visual Basic language)
+    4. EndingGameController.vb (VB file - project item file created in Visual Basic language)
+    5. GameController.vb (VB file - project item file created in Visual Basic language)
+    6. GameLogic.vb (VB file - project item file created in Visual Basic language)
+    7. GameResources.vb (VB file - project item file created in Visual Basic language)
+    8. GameState.vb (VB file - project item file created in Visual Basic language)
+    9. HighScoreController.vb (VB file - project item file created in Visual Basic language)
+    10. MenuController.vb (VB file - project item file created in Visual Basic language)
+    11. UtilityFUnctions (VB file - project item file created in Visual Basic language)
+    
+   tmp file contains:
+    nothing
+    
+   .gitignore file (it is used to tell git to ignore which files to avoid commiting transient files)
+   build.sh (used to trigger build process)
+   clean.sh (used to trigger clean process)
+   contributors (text document- contains the names of contributors who created the battleship game)
+   out (text document- shows the IDE used and version used and also where the save file is)
+   README ( Contains the instruction needed to run the battleship game)
+   run.sh (used to trigger run process)
