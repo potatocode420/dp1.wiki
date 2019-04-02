@@ -91,7 +91,7 @@ End Time: [exact!]
 
 * Enumeration names should not have any suffixes or prefixes
 
-##List of files and descriptions
+## List of files and descriptions
 
 All these files can be found in the battleships file downloaded from blackboard:
 
