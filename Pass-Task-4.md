@@ -60,9 +60,18 @@ End Time: [exact!]
 * ...
 
 ## Actions
-* [This is the main list that we need]
-* [Each action has Target Date, Personal(s), action inc outcome]
-* ...	
+* 28-3 Marc will create a new GitHub page and invite the other members
+* 28-3 Lim Jia Lok will create a trello board and invite the other members
+* 28-3 Aldalton will create a Toggl page and invite the other members
+* 01-3 Marc will be researching the coding standards
+* 02-4 Marc will create a wiki page to record any findings
+* 02-4 Aldaton will remove any unneeded files
+* 02-4 Lim Jia Lok will be testing to run the game
+* 02-4 Lim Jia Lok will be checking the functionality of the game and list missing functionality
+* 02-4 Lim Jia Lok will be checking for bugs of the game and list the bugs
+* 03-4 Lim Jia Lok will be coverting the VB code to C# code
+* 03-4 All members have to report on their findings in the wiki.
+
 
 # Coding Standards
 * Class names and method names use PascalCasing
