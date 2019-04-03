@@ -63,10 +63,32 @@ Start Time: [2:30 p.m.]
 End Time: [3:30 p.m.]
 
 ## Decisions
-* [List of decisions, such as what the team will do.]
-* [Ideally linked to a task or reference document]
-* [Decisions often require actions as well, i.e. update process document]
-* 
+* None (only general items requiring Actions this week)
+* AC, MC and LL needs to download the old code and make sure they can
+run it.
+* LL will create a Trello board created for this project and team. Actions
+and other details will be posted there. Columns used is decided by LL.
+* AC will create a Toggl team project to track the time the team uses.
+AC will invite team members (using email
+addresses). Activities tracked will be decided by each individual group members based on the task assigned to them.
+* AC, LL and MC will create a github account for this project. (Project from last task
+can be used if suitable.) Existing code base can be added.
+* MC will create the github wiki pages to document project details.
+* LL will find and list functional issues. What works the way it
+should and what does not and put it on wiki.
+* AC will list all the files, and what each file is for
+(description). Decide where this is stored. Put in wiki
+* AC will decide if some files (code or resources) not being used or not needed?
+Create a list and share on wiki.
+* What tools we can use to convert VB code to C# code? AC and LL will investigate and report back next meeting so
+we can decide and then do the work of converting.
+* What coding standards should we used for the project? MC will investigate and report back at the
+next meeting so that we can decide.
+* How much of the code has been documented, and once converted
+what needs to be done.LL will investigate and report.
+* LL will create a list to keep track of extensions ideas and
+new features that could be added (not bugs to fix). The work
+should not be done at this stage.
 
 ## Actions
 * 28-3 Marc will create a new GitHub page and invite the other members
