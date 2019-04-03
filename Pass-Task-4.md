@@ -11,6 +11,15 @@ Ask for help if that’s a problem.
 * The Programming Help Desk (Room E620) is available to help us with
 programming for this unit.
 
+## General Items
+
+* Each of the members have to download the code and make sure it can run on their machine
+
+* Each member require a github account
+
+* Required to create wiki page to record the details
+
+
 ## Decisions Needed
 * None (only general items requiring Actions this week)
 * Everyone needs to download the old code and make sure they can
