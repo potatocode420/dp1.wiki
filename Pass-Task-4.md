@@ -49,15 +49,15 @@ Date/Location: 28/3/19 at Swinburne University of Technology in A302
 
 Attendees: Marc Chai, Lim Jia Lok, Aldalton Choo
 
-Start Time: [2:30]
+Start Time: [2:30 p.m.]
 
-End Time: [exact!]
+End Time: [3:30 p.m.]
 
 ## Decisions
 * [List of decisions, such as what the team will do.]
 * [Ideally linked to a task or reference document]
 * [Decisions often require actions as well, i.e. update process document]
-* ...
+* 
 
 ## Actions
 * 28-3 Marc will create a new GitHub page and invite the other members
@@ -69,7 +69,7 @@ End Time: [exact!]
 * 02-4 Lim Jia Lok will be testing to run the game
 * 02-4 Lim Jia Lok will be checking the functionality of the game and list missing functionality
 * 02-4 Lim Jia Lok will be checking for bugs of the game and list the bugs
-* 03-4 Lim Jia Lok will be coverting the VB code to C# code
+* 03-4 Aldalton will be researching tools needed to convert VB code to C# and Lim Jia Lok will be coverting the VB code to C# code
 * 03-4 All members have to report on their findings in the wiki.
 
 
