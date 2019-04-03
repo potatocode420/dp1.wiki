@@ -10,8 +10,10 @@ Ask for help if that’s a problem.
 * We’ll be using toggl.com to keep track of time.
 * The Programming Help Desk (Room E620) is available to help us with
 programming for this unit.
+
 ## Decisions Needed
 * None (only general items requiring Actions this week)
+
 ##General Items
 * Everyone needs to download the old code and make sure they can
 run it.
