@@ -13,8 +13,6 @@ programming for this unit.
 
 ## Decisions Needed
 * None (only general items requiring Actions this week)
-
-##General Items
 * Everyone needs to download the old code and make sure they can
 run it.
 * Need a Trello board created for this project and team. Actions
