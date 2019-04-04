@@ -12,7 +12,7 @@ week. Also track time on tasks this week with Toggl.
 * Tutor must be added to github, trello and toggl.
 * The Programming Help Desk ATC620 is *still* available to help us
 with programming for this unit.
-Decisions Needed
+## Decisions Needed
 * Action(s) created to fix missing code documentation
 (Should not be one person – break into smaller tasks the team can share)
 
