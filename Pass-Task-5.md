@@ -91,11 +91,11 @@ code (simple functional side-by-side equivalence testing).
 
 * AC should add back in bin and tmp files deleted
 
-* AC will create a new trello and toggl board and invite everyone into it for this week's assignment.
+* AC will create a new trello board and invite everyone into it for this week's assignment.
 
 ## Actions
 
-* 5-4-19 AC should be done creating the toggle and trello board and invited everyone into the project.
+* 5-4-19 AC should be done creating the trello board and invited everyone into the project.
 
 * 9-4-19 AC,MC and LL should be able to report any other missing code documentation when they find more bugs when trying to fix known bugs.
 
