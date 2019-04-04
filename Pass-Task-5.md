@@ -32,3 +32,9 @@ result.
 not been identified and documented. This will be needed for the
 up-coming two-week sprint, so we should continue to look for these
 and note what they are. 
+
+# Meeting Minutes
+Date/Location: 4-Apr-2019 at 1:45 in A302
+## Decisions Needed
+## Actions
+## Decisions
