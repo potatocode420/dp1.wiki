@@ -1,7 +1,6 @@
 # Meeting Agenda
 Date/Location: 4-Apr-2019 at 1:45 in A302
 ## Information Updates/Reminders
-=============================
 * Last week was about analysing the legacy code.
 * This week is about converting and documenting the code
 * Next week we will use a sprint process over two weeks to fix
@@ -14,12 +13,10 @@ week. Also track time on tasks this week with Toggl.
 * The Programming Help Desk ATC620 is *still* available to help us
 with programming for this unit.
 Decisions Needed
-================
 * What tool(s) will be used to do the conversion, based on the
 report?
 * What coding standard will be used for C#, based on the report?
 ## General Items
-=============
 * Add tutor account to team tools (github, wiki, toggle)
 * Code needs to be converted, and the converted code committed to
 the repository. (Note – repository must start with VB code.)
