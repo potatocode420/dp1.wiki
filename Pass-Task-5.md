@@ -12,7 +12,9 @@ week. Also track time on tasks this week with Toggl.
 * Tutor must be added to github, trello and toggl.
 * The Programming Help Desk ATC620 is *still* available to help us
 with programming for this unit.
+
 ## Decisions Needed
+
 * Action(s) created to fix missing code documentation
 (Should not be one person – break into smaller tasks the team can share)
 
@@ -21,6 +23,16 @@ code (simple functional side-by-side equivalence testing).
 
 * Action(s) to improve the documented list of identified feature issues
 (Missing, bugs or possible extensions categories)
+
+* Adding in pictures of the bugs to better illustrate the bugs
+
+* Adding in pictures of the functionality issues to illustrate the problem
+
+* Solving the known bugs
+
+* Fix the functionality issues
+
+* Add in extension ideas
 
 ## General Items
 * Add tutor account to team tools (github, wiki, toggle)
@@ -38,10 +50,7 @@ result.
 not been identified and documented. This will be needed for the
 up-coming two-week sprint, so we should continue to look for these
 and note what they are. 
-* Adding in pictures of the bugs to better illustrate the bugs
-* Adding in pictures of the functionality issues to illustrate the problem
-* Solving the known bugs
-* Fix the functionality isssues
+
 
 # Meeting Minutes
 Date/Location: 28/3/19 at Swinburne University of Technology in A302
@@ -53,4 +62,26 @@ Start Time: [2:30 p.m.]
 End Time: [3:30 p.m.]
 
 ## Decisions
+
+* Everyone will fix the missing code documentation
+
+
+* Everyone will try to run the converted code to confirm converted code works the same as the pre-conversion
+code (simple functional side-by-side equivalence testing).
+
+* Everyone will try to improve the documented list of identified feature issues
+(Missing, bugs or possible extensions categories)
+
+* LL adding in pictures of the bugs to better illustrate the bugs
+
+* LL adding in pictures of the functionality issues to illustrate the problem
+
+* Everyone will try solve the known bugs
+
+* Everyone will fix the functionality issues
+
+* Everyone will add in extension ideas
+
+* AC Will add back in bin and tmp files deleted
+
 ## Actions
