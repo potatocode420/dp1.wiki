@@ -34,7 +34,13 @@ up-coming two-week sprint, so we should continue to look for these
 and note what they are. 
 
 # Meeting Minutes
-Date/Location: 4-Apr-2019 at 1:45 in A302
-## Decisions Needed
-## Actions
+Date/Location: 28/3/19 at Swinburne University of Technology in A302
+
+Attendees: Marc Chai, Lim Jia Lok, Aldalton Choo
+
+Start Time: [2:30 p.m.]
+
+End Time: [3:30 p.m.]
+
 ## Decisions
+## Actions
