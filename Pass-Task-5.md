@@ -44,11 +44,11 @@ End Time: [3:30 p.m.]
 
 ## Decisions
 * Action(s) created to fix missing code documentation
-- Should not be one person – break into smaller tasks the team can share.
+(Should not be one person – break into smaller tasks the team can share)
 
 * Action(s) created to confirm converted code works the same as the pre-conversion
 code (simple functional side-by-side equivalence testing).
 
 * Action(s) to improve the documented list of identified feature issues
-- Missing, bugs or possible extensions categories
+(Missing, bugs or possible extensions categories)
 ## Actions
