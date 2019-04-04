@@ -85,3 +85,23 @@ code (simple functional side-by-side equivalence testing).
 * AC Will add back in bin and tmp files deleted
 
 ## Actions
+* 9-4-19 Everyone should be able to fix the missing code documentation 
+
+
+* 9-4-19 Everyone will try to run the converted code to confirm converted code works the same as the pre-conversion
+code (simple functional side-by-side equivalence testing).
+
+* 9-4-19 Everyone will try to improve the documented list of identified feature issues
+(Missing, bugs or possible extensions categories)
+
+* 9-4-19 LL adding in pictures of the bugs to better illustrate the bugs
+
+* 9-4-19 LL adding in pictures of the functionality issues to illustrate the problem
+
+* 9-4-19 Everyone will try solve the known bugs
+
+* 9-4-19 Everyone will fix the functionality issues
+
+* 9-4-19 Everyone will add in extension ideas
+
+* 9-4-19 AC Will add back in bin and tmp files deleted
