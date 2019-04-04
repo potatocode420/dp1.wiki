@@ -220,8 +220,6 @@ All these files can be found in the battleships file downloaded from blackboard:
 
 ## Finding non-related files to battleship and deleting them
 
-* Bin file found in battleship file is not related because it is empty and is deleted
-
 * tmp file found in battleship file is not related becuase it is empty and is deleted
 
 ## Known Bugs
