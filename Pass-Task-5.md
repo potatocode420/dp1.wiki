@@ -63,28 +63,40 @@ End Time: [3:30 p.m.]
 
 ## Decisions
 
-* Everyone will fix the missing code documentation
+* AC,MC and LL will report any other missing code documentation when they find more bugs when trying to fix known bugs.
 
-
-* Everyone will try to run the converted code to confirm converted code works the same as the pre-conversion
+* AC, MC and LL will run the converted code to confirm converted code works the same as the pre-conversion
 code (simple functional side-by-side equivalence testing).
 
-* Everyone will try to improve the documented list of identified feature issues
+* AC, LL and MC will add more known bugs to the documented list of identified feature issues
 (Missing, bugs or possible extensions categories)
 
-* LL adding in pictures of the bugs to better illustrate the bugs
+* LL will be adding in pictures of the bugs to better illustrate the bugs
 
-* LL adding in pictures of the functionality issues to illustrate the problem
+* LL will be adding in pictures of the functionality issues to illustrate the problem
 
-* Everyone will try solve the known bugs
+* AC will be fixing the buttons disappearing and making the arrow button point in the correct direction
 
-* Everyone will fix the functionality issues
+* LL will be fixing the board being out of bounds and coordinates not labelled correctly.
 
-* Everyone will add in extension ideas
+* MC will do the fixing of score boards not showing and board not functioning properly when clicking on a specific grid.
 
-* AC Will add back in bin and tmp files deleted
+* AC will be assigning colors to different AIs.
+
+* LL will do the highlighting difficulties chosen by the player and adding the no surrender or quit button in playing interface.
+
+* MC will be assigning different sound effect for AI and players.
+
+* AC,MC and LL will brainstorm to come up with new extensions to be added into the game
+
+* AC should add back in bin and tmp files deleted
+
+* AC will create a new trello and toggl board and invite everyone into it for this week's assignment.
 
 ## Actions
+
+* 5-4-19 AC should be done creating the toggle and trello board and invited everyone into the project.
+
 * 9-4-19 AC,MC and LL should be able to report any other missing code documentation when they find more bugs when trying to fix known bugs.
 
 * 9-4-19 AC, MC and LL should have run the converted code to confirm converted code works the same as the pre-conversion
