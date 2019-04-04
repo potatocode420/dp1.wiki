@@ -85,23 +85,28 @@ code (simple functional side-by-side equivalence testing).
 * AC Will add back in bin and tmp files deleted
 
 ## Actions
-* 9-4-19 Everyone should be able to fix the missing code documentation 
+* 9-4-19 AC,MC and LL should be able to report any other missing code documentation when they find more bugs when trying to fix known bugs.
 
-
-* 9-4-19 Everyone should have run the converted code to confirm converted code works the same as the pre-conversion
+* 9-4-19 AC, MC and LL should have run the converted code to confirm converted code works the same as the pre-conversion
 code (simple functional side-by-side equivalence testing).
 
-* 9-4-19 Everyone should be able to improve the documented list of identified feature issues
+* 9-4-19 AC, LL and MC will add more known bugs to the documented list of identified feature issues
 (Missing, bugs or possible extensions categories)
 
 * 9-4-19 LL should be done adding in pictures of the bugs to better illustrate the bugs
 
 * 9-4-19 LL should be done adding in pictures of the functionality issues to illustrate the problem
 
-* 9-4-19 Everyone should solve the known bugs
+* 9-4-19 AC should be done with fixing the buttons disappearing and making the arrow button point in the correct direction
+* 9-4-19 LL should be done with fixing the board being out of bounds and coordinates not labelled correctly.
+* 9-4-19 MC should be done with fixing the the score boards not showing and board not functioning properly when clicking on a specific grid.
 
-* 9-4-19 Everyone should fix the functionality issues
+* 9-4-19 AC should be done assigning colors to different AIs.
 
-* 9-4-19 Everyone should add in extension ideas
+* 9-4-19 LL should be done highlighting difficulties chosen by the player and adding the no surrender or quit button in playing interface.
+
+* 9-4-19 MC should be done assigning different sound effect for AI and players.
+
+* 9-4-19 AC,MC and LL will brainstorm to come up with new extensions to be added into the game
 
 * 9-4-19 AC should add back in bin and tmp files deleted
