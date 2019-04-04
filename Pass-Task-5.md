@@ -13,9 +13,14 @@ week. Also track time on tasks this week with Toggl.
 * The Programming Help Desk ATC620 is *still* available to help us
 with programming for this unit.
 Decisions Needed
-* What tool(s) will be used to do the conversion, based on the
-report?
-* What coding standard will be used for C#, based on the report?
+* Action(s) created to fix missing code documentation
+(Should not be one person – break into smaller tasks the team can share)
+
+* Action(s) created to confirm converted code works the same as the pre-conversion
+code (simple functional side-by-side equivalence testing).
+
+* Action(s) to improve the documented list of identified feature issues
+(Missing, bugs or possible extensions categories)
 ## General Items
 * Add tutor account to team tools (github, wiki, toggle)
 * Code needs to be converted, and the converted code committed to
@@ -43,12 +48,4 @@ Start Time: [2:30 p.m.]
 End Time: [3:30 p.m.]
 
 ## Decisions
-* Action(s) created to fix missing code documentation
-(Should not be one person – break into smaller tasks the team can share)
-
-* Action(s) created to confirm converted code works the same as the pre-conversion
-code (simple functional side-by-side equivalence testing).
-
-* Action(s) to improve the documented list of identified feature issues
-(Missing, bugs or possible extensions categories)
 ## Actions
