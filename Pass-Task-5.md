@@ -21,6 +21,7 @@ code (simple functional side-by-side equivalence testing).
 
 * Action(s) to improve the documented list of identified feature issues
 (Missing, bugs or possible extensions categories)
+
 ## General Items
 * Add tutor account to team tools (github, wiki, toggle)
 * Code needs to be converted, and the converted code committed to
@@ -37,6 +38,10 @@ result.
 not been identified and documented. This will be needed for the
 up-coming two-week sprint, so we should continue to look for these
 and note what they are. 
+* Adding in pictures of the bugs to better illustrate the bugs
+* Adding in pictures of the functionality issues to illustrate the problem
+* Solving the known bugs
+* Fix the functionality isssues
 
 # Meeting Minutes
 Date/Location: 28/3/19 at Swinburne University of Technology in A302
