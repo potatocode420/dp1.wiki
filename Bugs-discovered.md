@@ -147,7 +147,6 @@ Adding ‘using SwinGameSDK;’ to some classes.
 ![image](https://user-images.githubusercontent.com/39506889/55860531-0ac72480-5ba7-11e9-8b09-427f7c43b2f0.png)
 
 # Unresolved bugs
-
 ## Team Unresolved Bugs
 
 **1. SwinGameSDK not working and throwing exceptions when trying to run the program.**
