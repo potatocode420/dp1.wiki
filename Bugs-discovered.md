@@ -15,7 +15,7 @@
 
 ## Lim Jia Lok Resolved Bugs
 
-1. Fixed the case sensitive bugs that occurred from converting VB to C#
+**1. Fixed the case sensitive bugs that occurred from converting VB to C#**
  
 Bugs in DeploymentController class
 ![VK2](https://user-images.githubusercontent.com/48543482/55854762-3ee71900-5b98-11e9-9d44-876a08f86dbe.PNG)
@@ -30,7 +30,7 @@ Fixed case sensitive in SeaGrid
 
 
 
-2. Removing redundant code after conversion e.g. throw new followed by break; (remove break)
+**2. Removing redundant code after conversion e.g. throw new followed by break; (remove break)**
  
 Redundant code in AIHardPlayer class
 ![remove redundant](https://user-images.githubusercontent.com/48543482/55854759-3e4e8280-5b98-11e9-8ecf-6743dfd5877e.PNG)
@@ -41,9 +41,13 @@ Fixed
 
 
 
-3. Missing method contexts. e.g GameFont(). Should be GameResources.GameFont()
+**3. Missing method contexts. e.g GameFont(). Should be GameResources.GameFont()**
+<br/>
 Adding in 
+<br/>
 using static HighScoreController;
+<br/>
+
 using static MenuController;
 using static DeploymentController;
 using static DiscoveryController;
@@ -55,29 +59,33 @@ for MenuController class, UtilityFunctions class
 
 
 
-4. Fix incorrect use of indexing
+**4. Fix incorrect use of indexing**
  
 Fixed the indexing bug in MenuController class.
+![array fix](https://user-images.githubusercontent.com/48543482/55854763-3ee71900-5b98-11e9-85fa-6fe4a1a98fd5.PNG)
+
+
+**5. Fix the access to SwinGameSDK**
+Adding ‘using SwinGameSDK;’ to some classes.
+
+**6. Fix missing initialization of the variable**
+ 
+Initialise the fillColor variable in UtilityFunction class
+![initilaise](https://user-images.githubusercontent.com/48543482/55854756-3db5ec00-5b98-11e9-9494-568130f62910.PNG)
+
+
+**7.  Fix incorrect implementation of the interface**
 ![interface](https://user-images.githubusercontent.com/48543482/55854757-3db5ec00-5b98-11e9-83a4-cc2fe0dc6e3d.PNG)
 
 
 
-5. Fix the access to SwinGameSDK
-Adding ‘using SwinGameSDK;’ to some classes.
-
-6. Fix missing initialization of the variable
- 
-Initialise the fillColor variable in UtilityFunction class
-
-7.  Fix incorrect implementation of the interface
- 
-
-8. Fix missing or incorrect modifier to the methods
+**8. Fix missing or incorrect modifier to the methods**
+ ![Capture](https://user-images.githubusercontent.com/48543482/55854764-3ee71900-5b98-11e9-88a3-82242a73c92c.PNG)
  
 
 
-9.  Fix missing implementation in switch case and duplicate switch case (Requires revisit)
- 
+**9.  Fix missing implementation in switch case and duplicate switch case (Requires revisit)**
+![imple](https://user-images.githubusercontent.com/48543482/55854754-3db5ec00-5b98-11e9-88d3-db111ade3664.PNG)
 
 
 
