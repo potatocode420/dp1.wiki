@@ -132,8 +132,13 @@ Adding ‘using SwinGameSDK;’ to some classes.
 
 ## Marc Chai Resolved Bugs
 
-**1. Bugs that I have fixed in HighScoreController file by deleting .Item as in the current context it is not used to access the index in C# and also adding in the files being used at the top.**
-![Fix bugs in HighScoreController](https://user-images.githubusercontent.com/48203082/55857364-7e653380-5b9f-11e9-82fe-b70360a526ba.PNG)
+**1. Bugs that I have fixed in GameController file by adding the necessary files needed to reference other classes.**
+![image](https://user-images.githubusercontent.com/39506889/55859719-35b07900-5ba5-11e9-8bd5-0d4f652b9009.png)
+![image](https://user-images.githubusercontent.com/39506889/55859811-67294480-5ba5-11e9-86b5-30c22bb0fc23.png)
+
+**2. I have fixed the _Ships object initialiser by changing it to static.
+![image](https://user-images.githubusercontent.com/39506889/55860170-3564ad80-5ba6-11e9-9195-dd0465e7d9c5.png)
+
 
 
 
