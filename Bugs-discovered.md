@@ -132,12 +132,19 @@ Adding ‘using SwinGameSDK;’ to some classes.
 
 ## Marc Chai Resolved Bugs
 
-**1. Bugs that I have fixed in GameController file by adding the necessary files needed to reference other classes.**
+**1. I have fixed in the bug in GameController file where references for functions cannot be found by adding the necessary files needed to reference other classes.**
+
 ![image](https://user-images.githubusercontent.com/39506889/55859719-35b07900-5ba5-11e9-8bd5-0d4f652b9009.png)
 ![image](https://user-images.githubusercontent.com/39506889/55859811-67294480-5ba5-11e9-86b5-30c22bb0fc23.png)
 
-**2. I have fixed the _Ships object initialiser by changing it to static.
+**2. I have fixed the _Ships object initialiser by changing it to static.**
 ![image](https://user-images.githubusercontent.com/39506889/55860170-3564ad80-5ba6-11e9-9195-dd0465e7d9c5.png)
+
+**3. I have fixed the bug in SeaGrid that was hindering its implementation in other classes by removing the row and col getters.**
+![image](https://user-images.githubusercontent.com/39506889/55860422-c6d41f80-5ba6-11e9-8ce0-a5026f6cb713.png)
+
+**4. I have fixed the bug in SeaGridAdapter where the declaaration of TileView was bugged because of the row and col that were previously in SeaGrid.**
+https://user-images.githubusercontent.com/39506889/55860531-0ac72480-5ba7-11e9-8b09-427f7c43b2f0.png
 
 
 
