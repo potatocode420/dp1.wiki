@@ -112,6 +112,27 @@ Adding ‘using SwinGameSDK;’ to some classes.
 **1. Bugs that I have fixed in HighScoreController file by deleting .Item as in the current context it is not used to access the index in C# and also adding in the files being used at the top.**
 ![Fix bugs in HighScoreController](https://user-images.githubusercontent.com/48203082/55857364-7e653380-5b9f-11e9-82fe-b70360a526ba.PNG)
 
+**2. Bugs that I have fixed in Discovery Controller by adding the necessary files that is being used by the DiscoveryController file.**
+![Fix Bugs in Discovery Controller](https://user-images.githubusercontent.com/48203082/55857423-b7050d00-5b9f-11e9-80d4-957d4579cd5b.PNG)
+
+**3. Bugs that I have fixed in EndingGameController by adding the necessary files that is being used by the EndingGameController file**
+![Fix Bugs in EndingGameController](https://user-images.githubusercontent.com/48203082/55857450-c84e1980-5b9f-11e9-8edc-e1a1b216a7a7.PNG)
+
+**4. Bugs that I have fixed in GameLogic by adding the necessary files that is being used by the GameLogic file.**
+![Fix Bugs in GameLogic](https://user-images.githubusercontent.com/48203082/55857497-e451bb00-5b9f-11e9-9d67-1faabb72f314.PNG)
+
+**5. Fixed bugs in AI player file by adding the parentheses at the end of SwinGame.WindowCloseRequested to call the method properly.**
+![Bug fix in AllPlayer file](https://user-images.githubusercontent.com/48203082/55857523-f6cbf480-5b9f-11e9-9850-1e58aa890152.PNG)
+
+**6. Fixed bugs in player file by removing the .Item as in the current context it is not used to access the index in C#**
+![Error in player cs file](https://user-images.githubusercontent.com/48203082/55857576-0b0ff180-5ba0-11e9-9f59-e8ee4b454476.PNG)
+
+**7. Fixed Bugs in ship file by adding an (int) in front of _shipName because we are trying to convert a string into an int into _sizeOfShip.**
+![Bug fix in ship file](https://user-images.githubusercontent.com/48203082/55857670-4b6f6f80-5ba0-11e9-8c40-f85ebe8f8929.PNG)
+
+
+
+
 
 
 
