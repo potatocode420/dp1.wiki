@@ -67,6 +67,7 @@ for MenuController class, UtilityFunctions class
 
 <br/>
 <br/>
+
 **4. Fix incorrect use of indexing**
  
 <br/>
@@ -76,6 +77,7 @@ for MenuController class, UtilityFunctions class
 
 <br/>
 <br/>
+
 **5. Fix the access to SwinGameSDK**
 <br/>
 <br/>
