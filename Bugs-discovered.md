@@ -107,6 +107,11 @@ Adding ‘using SwinGameSDK;’ to some classes.
 **9.  Fix missing implementation in switch case and duplicate switch case (Requires revisit)**
 ![imple](https://user-images.githubusercontent.com/48543482/55854754-3db5ec00-5b98-11e9-88d3-db111ade3664.PNG)
 
+## Aldalton Choo Resolved Bugs
+
+**1. Bugs that I have fixed in HighScoreController file by deleting .Item as in the current context it is not used to access the index in C# and also adding in the files being used at the top. **
+
+
 
 
 
