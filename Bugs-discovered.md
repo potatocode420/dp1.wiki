@@ -18,17 +18,17 @@
 **1. Fixed the case sensitive bugs that occurred from converting VB to C#**
 <br/>
 <br/>
-Bugs in DeploymentController class
+* Bugs in DeploymentController class
 ![VK2](https://user-images.githubusercontent.com/48543482/55854762-3ee71900-5b98-11e9-9d44-876a08f86dbe.PNG)
 <br/>
 <br/>
 
-Fixed
+* Fixed
 ![VK](https://user-images.githubusercontent.com/48543482/55854761-3e4e8280-5b98-11e9-94a3-e1b35bb210f3.PNG)
 <br/>
 <br/>
 
-Fixed case sensitive in SeaGrid
+* Fixed case sensitive in SeaGrid
 ![case sensitive](https://user-images.githubusercontent.com/48543482/55854767-3f7faf80-5b98-11e9-9d68-6efb334f3e48.PNG)
 <br/>
 <br/>
@@ -37,12 +37,12 @@ Fixed case sensitive in SeaGrid
 **2. Removing redundant code after conversion e.g. throw new followed by break; (remove break)**
  <br/>
 <br/>
-Redundant code in AIHardPlayer class
+* Redundant code in AIHardPlayer class
 ![remove redundant](https://user-images.githubusercontent.com/48543482/55854759-3e4e8280-5b98-11e9-8ecf-6743dfd5877e.PNG)
  <br/>
 <br/>
 
-Fixed
+* Fixed
 ![remove2](https://user-images.githubusercontent.com/48543482/55854760-3e4e8280-5b98-11e9-8a42-41e408910ca0.PNG)
 <br/>
 <br/>
@@ -69,18 +69,28 @@ for MenuController class, UtilityFunctions class
 <br/>
 **4. Fix incorrect use of indexing**
  
-Fixed the indexing bug in MenuController class.
+<br/>
+<br/>
+* Fixed the indexing bug in MenuController class.
 ![array fix](https://user-images.githubusercontent.com/48543482/55854763-3ee71900-5b98-11e9-85fa-6fe4a1a98fd5.PNG)
 
-
+<br/>
+<br/>
 **5. Fix the access to SwinGameSDK**
+<br/>
+<br/>
 Adding ‘using SwinGameSDK;’ to some classes.
+<br/>
+<br/>
 
 **6. Fix missing initialization of the variable**
+<br/>
+<br/>
  
-Initialise the fillColor variable in UtilityFunction class
+* Initialise the fillColor variable in UtilityFunction class
 ![initilaise](https://user-images.githubusercontent.com/48543482/55854756-3db5ec00-5b98-11e9-9494-568130f62910.PNG)
-
+<br/>
+<br/>
 
 **7.  Fix incorrect implementation of the interface**
 ![interface](https://user-images.githubusercontent.com/48543482/55854757-3db5ec00-5b98-11e9-83a4-cc2fe0dc6e3d.PNG)
