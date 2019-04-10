@@ -151,6 +151,12 @@ Adding ‘using SwinGameSDK;’ to some classes.
 **1. SwinGameSDK not working and throwing exceptions when trying to run the program.**
 ![image](https://user-images.githubusercontent.com/39506889/55861309-aefd9b00-5ba8-11e9-92e4-43c65214578e.png)
 
+## Marc Chai Unresolved Bugs
+
+**1. Score boards not showing and board not functioning properly when clicking on a specific grid.**
+
+**2. Same sound effects for both AI and players.**
+
 
 
 
