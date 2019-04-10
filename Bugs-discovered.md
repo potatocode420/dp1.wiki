@@ -109,7 +109,8 @@ Adding ‘using SwinGameSDK;’ to some classes.
 
 ## Aldalton Choo Resolved Bugs
 
-**1. Bugs that I have fixed in HighScoreController file by deleting .Item as in the current context it is not used to access the index in C# and also adding in the files being used at the top. **
+**1. Bugs that I have fixed in HighScoreController file by deleting .Item as in the current context it is not used to access the index in C# and also adding in the files being used at the top.**
+![Fix bugs in HighScoreController](https://user-images.githubusercontent.com/48203082/55857364-7e653380-5b9f-11e9-82fe-b70360a526ba.PNG)
 
 
 
