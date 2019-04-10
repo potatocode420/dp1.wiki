@@ -13,7 +13,7 @@
 
 # Resolved bugs
 
-##Lim Jia Lok Resolved Bugs
+## Lim Jia Lok Resolved Bugs
 
 1. Fixed the case sensitive bugs that occurred from converting VB to C#
  
