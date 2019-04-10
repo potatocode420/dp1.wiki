@@ -144,7 +144,7 @@ Adding ‘using SwinGameSDK;’ to some classes.
 ![image](https://user-images.githubusercontent.com/39506889/55860422-c6d41f80-5ba6-11e9-8ce0-a5026f6cb713.png)
 
 **4. I have fixed the bug in SeaGridAdapter where the declaaration of TileView was bugged because of the row and col that were previously in SeaGrid.**
-https://user-images.githubusercontent.com/39506889/55860531-0ac72480-5ba7-11e9-8b09-427f7c43b2f0.png
+![image](https://user-images.githubusercontent.com/39506889/55860531-0ac72480-5ba7-11e9-8b09-427f7c43b2f0.png)
 
 
 
