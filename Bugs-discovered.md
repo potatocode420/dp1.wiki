@@ -1,5 +1,4 @@
-# Bugs during conversion
-## SwinGameSDK not working
+# Bugs discovered
 
 1. The case sensitive bugs that occurred from converting VB to C# e.g VK_ESCAPE instead of vk_ESCAPE
 2. Removing redundant code after conversion e.g. throw new followed by break; (remove break)
@@ -10,6 +9,7 @@
 7. Missing initialization of the variable
 8. Incorrect implementation of the interface
 9. Missing or incorrect modifier to the methods. eg. static
+10. Redundant code that prevents implementation
 
 # Resolved bugs
 
@@ -145,6 +145,11 @@ Adding ‘using SwinGameSDK;’ to some classes.
 
 **4. I have fixed the bug in SeaGridAdapter where the declaaration of TileView was bugged because of the row and col that were previously in SeaGrid.**
 ![image](https://user-images.githubusercontent.com/39506889/55860531-0ac72480-5ba7-11e9-8b09-427f7c43b2f0.png)
+
+# Unresolved bugs
+
+**1. SwinGameSDK not working and throwing exceptions when trying to run the program.**
+![image](https://user-images.githubusercontent.com/39506889/55861309-aefd9b00-5ba8-11e9-92e4-43c65214578e.png)
 
 
 
