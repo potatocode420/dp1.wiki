@@ -52,3 +52,4 @@ estimated using 1,2,4,8 hour categories. (Today)
 discussion and approval with the project owner. (Today)
 * Once Sprint has started, hold a daily scrum meeting. (Start next
 week?) 
+* Bugs from previous week still need to be fixed
