@@ -52,4 +52,36 @@ estimated using 1,2,4,8 hour categories. (Today)
 discussion and approval with the project owner. (Today)
 * Once Sprint has started, hold a daily scrum meeting. (Start next
 week?) 
-* Bugs from previous week still need to be fixed
+* Still need to make then SwinGameSDK to work as the program could not run without it.
+* Game bugs that exist from the previous week still need fixing as the program could not run
+* Game functionality that is missing or not working from the previous week still need fixing as the program could not run
+
+
+# Meeting Minutes
+Date/Location: 11/4/19 at Swinburne University of Technology in A302
+
+Attendees: Marc Chai, Lim Jia Lok, Aldalton Choo
+
+Start Time: [2:30 p.m.]
+
+End Time: [3:30 p.m.]
+
+## Decisions
+
+* LL will add in an extension for the UI portion of the battleship program by adding new sound for the AI, different colour for the AI, and also a reset button in the playing interface to clear the board.
+
+* LL will add in an extension for the score board in the playing interface to show the players' score. 
+
+* AC will add in an extension to have an easy mode as the current game logically only has two modes which is medium and hard.
+
+* MC will add in an extension to have an undo button to redo one move in the playing interface.
+
+## Actions
+
+* 20-4-19 LL should be done adding the new sound and colour for the AI and also a reset button to clear the board
+
+* 20-4-19 LL should be done adding in the scoreboard
+
+* 20-4-19 AC should be done adding in easy mode for the game
+
+* 20-4-19 MC should be done adding in an undo button
