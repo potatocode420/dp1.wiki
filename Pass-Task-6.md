@@ -26,10 +26,6 @@ code (simple functional side-by-side equivalence testing).
 * Action(s) to improve the documented list of identified feature issues
 (Missing, bugs or possible extensions categories)
 
-* Adding in pictures of the bugs to better illustrate the bugs
-
-* Adding in pictures of the functionality issues to illustrate the problem
-
 * Solving the known bugs
 
 * Fix the functionality issues
