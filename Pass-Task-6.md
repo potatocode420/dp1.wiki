@@ -68,6 +68,12 @@ End Time: [3:30 p.m.]
 
 ## Decisions
 
+* AC will be fixing the buttons disappearing and making the arrow button point in the correct direction
+
+* LL will be fixing the board being out of bounds and coordinates not labelled correctly.
+
+* MC will do the fixing of the board not functioning properly when clicking on a specific grid.
+
 * LL will add in an extension for the UI portion of the battleship program by adding new sound for the AI, different colour for the AI, and also a reset button in the playing interface to clear the board.
 
 * LL will add in an extension for the score board in the playing interface to show the players' score. 
@@ -77,6 +83,12 @@ End Time: [3:30 p.m.]
 * MC will add in an extension to have an undo button to redo one move in the playing interface.
 
 ## Actions
+
+* 15-4-19 AC should be done with fixing the buttons disappearing and making the arrow button point in the correct direction
+
+* 15-4-19 LL should be done with fixing the board being out of bounds and coordinates not labelled correctly.
+
+* 15-4-19 MC should be done with fixing the board not functioning properly when clicking on a specific grid.
 
 * 20-4-19 LL should be done adding the new sound and colour for the AI and also a reset button to clear the board
 
