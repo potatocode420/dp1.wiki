@@ -82,5 +82,22 @@ Start Time: [2:00 p.m.]
 
 End Time: [3:30 p.m.]
 
+## Decisions
 
+* AC will be fixing the highscore problem
 
+* LL will fix the font of the game
+
+* LL will improve upon the aesthetic of the game
+
+* MC will fix the coordinate bug
+
+## Actions
+
+* 1-5-19 AC should be done with fixing highscore probloem where the highscore is not saved upon quitting and not recorded in the highscfore.txt file.
+
+* 1-5-19 LL should be done with improving the font design and size to increase the visibility.
+
+* 1-5-19 LL should be done with improving aesthetic of the UI of the game to make it easier on the eyes.
+
+* 1-5-19 MC will fix the coordinate bug that is causing the coordinate shown to be incorrect
