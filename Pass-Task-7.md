@@ -4,11 +4,11 @@ Date/Location: 25-April-2019 at 2:00PM in A302
 
 ## Sprint Review 
 
-*Added an easy AI mode by AC
-*Added mute button by Marc
-*Added reset button by LL and change the colour of the AI
-*AC fixed the bug where ships deployed will be a few square above the mouse cursor
-*AC fixed the bug 
+* Added an easy AI mode by AC
+* Added mute button by Marc
+* Added reset button by LL and change the colour of the AI
+* AC fixed the bug where ships deployed will be a few square above the mouse cursor
+* AC fixed the bug where the ship is not able to deploy in a vertical position
 
 ## Information Updates/Reminders
 
