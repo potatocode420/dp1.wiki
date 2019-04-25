@@ -1,1 +1,1 @@
-![](https://ui-ex.com/images/pepe-transparent-laugh-1.png)
+![](https://steamuserimages-a.akamaihd.net/ugc/957479022042313732/E3BEA40AF3255C2BC8C70D082EAE81DB640A7B7E/)
