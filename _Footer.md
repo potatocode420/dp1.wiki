@@ -1,1 +1,1 @@
-https://ui-ex.com/images/pepe-transparent-laugh-1.png
+![](https://ui-ex.com/images/pepe-transparent-laugh-1.png)
