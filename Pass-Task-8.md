@@ -18,8 +18,9 @@ Date/Location: 2-May-2019 at 2:00PM in A302
 * The high score background image should be changed to improve on the aesthetic
 * The background music should be changed to have a better listening experience
 * Add an instruction page to help user understand how to play
+* The ship images will be changed to reflect a more realistic ship
 * Busy with other assignments thus making it hard to dedicate the time for the game
-* 
+* Marc broke his spectacles thus making it hard for him to see the code properly so we have to point out some coding mistakes he did
 
 ## Information Updates/Reminders
 
@@ -37,15 +38,11 @@ with programming for this unit.
 
 ## Decisions Needed
 
-* Solving the leftover known game bugs
+* Code in new extensions to further improve on the game
 
-* Implement the extensions that re not implemented yet
+* Repair some issues that might occur from adding extension
 
-* Fix some functionality issues with the extensions implemented
-
-* Fix the the issue where the high score is not saved and not outputted to the highscore.txt file.
-
-* Improve upon the UI of the game
+* Improving on the overall user interface
 
 ## General Items
 * The Trello board needs to be updated ready for the planned
@@ -63,13 +60,10 @@ estimated using 1,2,4,8 hour categories. (Today)
 discussion and approval with the project owner. (Today)
 * Once Sprint has started, hold a daily scrum meeting. (Start next
 week?) 
-* Game bugs that exist from the previous week still need fixing 
-* Game functionality that is missing or not working from the previous week still need fixing as the program could not run
-* Extensions will need to be improved upon and those that are not implemented yet to be implemented and also fix the functionality issues that come with it.
-
+* New extensions will need to be implemented
 
 # Meeting Minutes
-Date/Location: 25/4/19 at Swinburne University of Technology in A302
+Date/Location: 2/5/19 at Swinburne University of Technology in A302
 
 Attendees: Marc Chai, Lim Jia Lok, Aldalton Choo
 
@@ -79,20 +73,24 @@ End Time: [3:30 p.m.]
 
 ## Decisions
 
-* AC will be fixing the highscore problem
+* AC will implementing new background music
 
-* LL will fix the font of the game
+* AC will try to implement a new menu background image
 
-* LL will improve upon the aesthetic of the game
+* LL will add instruction page
 
-* MC will fix the coordinate bug
+* LL will change ship images 
+
+* MC will make the high score UI look better
 
 ## Actions
 
-* 1-5-19 AC should be done with fixing highscore probloem where the highscore is not saved upon quitting and not recorded in the highscfore.txt file.
+* 8-5-19 AC should be done implementing a new background music to improve on the user experience when playing the game
 
-* 1-5-19 LL should be done with improving the font design and size to increase the visibility.
+* 8-5-19 AC will implement new menu background image to improve on the aesthetic of the menu
 
-* 1-5-19 LL should be done with improving aesthetic of the UI of the game to make it easier on the eyes.
+* 8-5-19 LL will add an instruction page to help the user understand how to play the game
 
-* 1-5-19 MC will fix the coordinate bug that is causing the coordinate shown to be incorrect
+* 8-5-19 LL will change the ship images to a more realistic one to help improve the look of the ship
+
+* 8-5-19 MC will improve on the high score UI to include options to cycle from easy, medium, and hard mode scores and also the background image to improve visibility.
