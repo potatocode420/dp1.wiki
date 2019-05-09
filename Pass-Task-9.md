@@ -37,11 +37,9 @@ with programming for this unit.
 
 ## Decisions Needed
 
-* Code in new extensions to further improve on the game
+* Create new extensions to extend the features 
 
-* Repair some issues that might occur from adding extension
-
-* Improving on the overall user interface
+* Fix any extensions bugs that had occurred
 
 ## General Items
 * The Trello board needs to be updated ready for the planned
@@ -57,9 +55,8 @@ done and into Trello (today).
 estimated using 1,2,4,8 hour categories. (Today)
 * The new Sprint backlog needs to be pre-selected ready for
 discussion and approval with the project owner. (Today)
-* Once Sprint has started, hold a daily scrum meeting. (Start next
-week?) 
-* New extensions will need to be implemented
+* Once Sprint has started, hold a daily scrum meeting. 
+* Extensions that are new will be added
 
 # Meeting Minutes
 Date/Location: 9/5/19 at Swinburne University of Technology in A302
@@ -72,24 +69,16 @@ End Time: [3:30 p.m.]
 
 ## Decisions
 
-* AC will implementing new background music
+* AC will implement cheat mode 
 
-* AC will try to implement a new menu background image
+* LL will create a timer 
 
-* LL will add instruction page
-
-* LL will change ship images 
-
-* MC will make the high score UI look better
+* MC will create slider buttons to control the volumne
 
 ## Actions
 
-* 8-5-19 AC should be done implementing a new background music to improve on the user experience when playing the game
+* 15-5-19 AC should create a cheat mode to give the players the ability to modify certain elements of the game like extra lives and etc.
 
-* 8-5-19 AC will implement new menu background image to improve on the aesthetic of the menu
+* 15-5-19 LL should create a timer to restraint the user to choose a tile immediately within that time limit
 
-* 8-5-19 LL will add an instruction page to help the user understand how to play the game
-
-* 8-5-19 LL will change the ship images to a more realistic one to help improve the look of the ship
-
-* 8-5-19 MC will improve on the high score UI to include options to cycle from easy, medium, and hard mode scores and also the background image to improve visibility.
+* 8-5-19 Marc should create sliders to control the volume so that the value of the sound can be control from 0 to 100.
