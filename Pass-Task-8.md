@@ -2,26 +2,6 @@
 
 Date/Location: 2-May-2019 at 2:00PM in A302
 
-## Sprint Review 
-
-* Improved on the font size and selection
-* Improved on the game aesthetic
-* Fix the high score problem
-* Fix the coordinate bug problem
-* Product owner was satisfied with the improvement on font, game aesthetic, the high score fix and coordinate bug.
-
-## Sprint Retrospective 
-
-* Everyone manage to attend the scrum meeting despite the busy schedule
-* Problems encountered during the sprint is manageable 
-* The menu background image should be changed to improve on the aesthetic
-* The high score background image should be changed to improve on the aesthetic
-* The background music should be changed to have a better listening experience
-* Add an instruction page to help user understand how to play
-* The ship images will be changed to reflect a more realistic ship
-* Busy with other assignments thus making it hard to dedicate the time for the game
-* Marc broke his spectacles thus making it hard for him to see the code properly so we have to point out some coding mistakes he did
-
 ## Information Updates/Reminders
 
 * Last week was about adding the extensions and documenting the code
